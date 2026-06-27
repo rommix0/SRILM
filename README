@@ -1,3 +1,10 @@
+note from @rommix0:
+
+	make sure you use the NO_TCL=X option so the compilation
+	can go through under Cygwin.
+	
+	NO_TCL=X make World
+
 Subdirectories of srilm
 
 	common/		shared makefiles (from the SRI DECIPHER(TM) system)

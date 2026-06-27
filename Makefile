@@ -4,6 +4,9 @@
 # $Header: /home/srilm/CVS/srilm/Makefile,v 1.73 2019/09/10 17:48:09 stolcke Exp $
 #
 
+# added so modern builds are possible
+SRILM = $(PWD)
+
 # SRILM = /home/speech/stolcke/project/srilm/devel
 MACHINE_TYPE := $(shell $(SRILM)/sbin/machine-type)
 
